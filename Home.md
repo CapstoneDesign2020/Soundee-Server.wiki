@@ -2,11 +2,12 @@ Welcome to the Soundee-Server wiki!
 
 # 📃API 명세서📃
 
+📎 BASE URL : AWS 땜에... 일단 localhost...^^
 
 ## 프로그램 요청
 
 **회원 관리**
-* [POST] 로그인 
+* [[POST] 로그인](https://github.com/CapstoneDesign2020/Soundee-Server/wiki/%5BPOST%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 
 **소리결과**
 * [POST] 프로그램에서 예측한 현재 들리는 소리 정보 전달
