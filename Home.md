@@ -7,7 +7,7 @@ Welcome to the Soundee-Server wiki!
 ## 프로그램 요청
 
 **회원 관리**
-* [POST] 로그인
+* [GET] 로그인
 
 **소리결과**
 * [POST] 프로그램에서 예측한 현재 들리는 소리 정보 저장
@@ -17,7 +17,7 @@ Welcome to the Soundee-Server wiki!
 
 **회원 관리**
 * [POST] 회원가입 
-* [[POST] 로그인](https://github.com/CapstoneDesign2020/Soundee-Server/wiki/%5BPOST%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+* [[GET] 로그인](https://github.com/CapstoneDesign2020/Soundee-Server/wiki/%5BPOST%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 
 
 **HOME**
