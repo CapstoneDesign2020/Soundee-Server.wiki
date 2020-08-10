@@ -17,8 +17,8 @@ NONE
 **req 설명**
 key | 설명 | type | 비고
 ---- | ---- | ---- | ----
-user_email | user의 이메일 값 | String | 
-user_pw | user의 비밀번호 값 | String | 
+email | user의 이메일 값 | String | 
+password | user의 비밀번호 값 | String | 
 
 - - - 
 ### res Body
