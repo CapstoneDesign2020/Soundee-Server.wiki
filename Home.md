@@ -16,7 +16,7 @@ Welcome to the Soundee-Server wiki!
 ## 안드로이드 요청
 
 **회원 관리**
-* [POST] 회원가입 
+* [[POST] 회원 가입](https://github.com/CapstoneDesign2020/Soundee-Server/wiki/%5BPOST%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
 * [[GET] 로그인](https://github.com/CapstoneDesign2020/Soundee-Server/wiki/%5BGET%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 
 
