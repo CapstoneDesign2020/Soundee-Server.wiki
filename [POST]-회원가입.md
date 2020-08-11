@@ -30,7 +30,6 @@ name | user의 이름 | String |
     "status": 200,
     "success": true,
     "message": "회원 가입 성공",
-    "data": {}
 }
 ```
 **회원가입 실패**
