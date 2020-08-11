@@ -26,7 +26,7 @@ Welcome to the Soundee-Server wiki!
 * [[DELETE] 소리 정보 삭제](https://github.com/CapstoneDesign2020/Soundee-Server/wiki/%5BDELETE%5D-%EC%86%8C%EB%A6%AC-%EC%A0%95%EB%B3%B4-%EC%82%AD%EC%A0%9C-%EC%9A%94%EC%B2%AD)
 
 **CHART**
-* [GET] 일일, 주간, 월간 통계 요청
+* [[GET] 일일, 주간, 월간 통계 요청](https://github.com/CapstoneDesign2020/Soundee-Server/wiki/%5BGET%5D-%EC%9D%BC%EC%9D%BC,-%EC%A3%BC%EA%B0%84,-%EC%9B%94%EA%B0%84-%ED%86%B5%EA%B3%84-%EC%9A%94%EC%B2%AD)
 
 ***
 
