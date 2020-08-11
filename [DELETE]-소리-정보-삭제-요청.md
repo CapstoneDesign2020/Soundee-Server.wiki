@@ -3,7 +3,7 @@
 
 METHOD | PATH | EXPLANATION
 ---- | ---- | ---- 
-DELETE | /home/false/:current_sound_idx | 예측한 현재 들리는 소리가 맞지 않을 때 소리 정보 삭제 요청
+DELETE | /sound | 예측한 현재 들리는 소리가 맞지 않을 때 소리 정보 삭제 요청
 
 ### req Header
 ```
