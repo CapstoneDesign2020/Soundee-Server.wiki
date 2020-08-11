@@ -1,7 +1,7 @@
 ## 현재 들리는 소리 정보 요청
 METHOD | PATH | EXPLANATION
 ---- | ---- | ---- 
-GET | /home/current-sound | 현재 들리는 소리 정보 요청
+GET | /sound | 현재 들리는 소리 정보 요청
 
 ### req Header
 ```
