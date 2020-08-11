@@ -22,6 +22,8 @@ password | user의 비밀번호 값 | String |
 
 - - - 
 ### res Body
+* cookie에 토큰 저장
+
 **로그인 성공**
 ```
 {
