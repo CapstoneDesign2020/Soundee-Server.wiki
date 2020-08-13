@@ -15,40 +15,112 @@ NONE
 - - - 
 ### res Body
 **일일, 주간, 월간 통계 가져오기 성공**
-* 맞는지 잘 모르겠음 - 테스트 해보고 수정할거ㅓ
+* 일단 이런식으로 가져옴
 * 단위는 횟수가 애매하니 횟수 * 5초로 해야할듯
 ```
 {
     "status": 200,
     "success": true,
-    "message": "일일, 주간, 월간 통계 가져오기 성공",
-    "data" : [
-            "daily" : {
-                  "water": 2,
-                  "motor": 3
-             },
-            "weekly" : [
-                      "2020-08-10" : {
-                           "water": 4,
-                           "motor": 5
-                      },
-                      "2020-08-11" : {
-                           "water": 4,
-                           "motor": 5
-                      }
-             ]
-            "monthly" : [
-                      "2020-07" : {
-                           "water": 4,
-                           "motor": 5
-                      },
-                      "2020-08" : {
-                           "water": 4,
-                           "motor": 5
-                      }
-             ]
-    ]
-
+    "message": "차트 데이터 가져오기 성공",
+    "data": {
+        "daily": [
+            {
+                "class": "motor",
+                "date": "20200813",
+                "value": 1
+            },
+            {
+                "class": "water",
+                "date": "20200813",
+                "value": 1
+            }
+        ],
+        "weekly": [
+            {
+                "class": "motor",
+                "date": "20200809",
+                "value": 1
+            },
+            {
+                "class": "motor",
+                "date": "20200810",
+                "value": 1
+            },
+            {
+                "class": "motor",
+                "date": "20200811",
+                "value": 3
+            },
+            {
+                "class": "motor",
+                "date": "20200812",
+                "value": 1
+            },
+            {
+                "class": "motor",
+                "date": "20200813",
+                "value": 1
+            },
+            {
+                "class": "water",
+                "date": "20200812",
+                "value": 3
+            },
+            {
+                "class": "water",
+                "date": "20200813",
+                "value": 1
+            }
+        ],
+        "monthly": [
+            {
+                "class": "motor",
+                "date": "202004",
+                "value": 1
+            },
+            {
+                "class": "motor",
+                "date": "202005",
+                "value": 1
+            },
+            {
+                "class": "motor",
+                "date": "202006",
+                "value": 1
+            },
+            {
+                "class": "motor",
+                "date": "202008",
+                "value": 7
+            },
+            {
+                "class": "water",
+                "date": "202004",
+                "value": 1
+            },
+            {
+                "class": "water",
+                "date": "202005",
+                "value": 1
+            },
+            {
+                "class": "water",
+                "date": "202006",
+                "value": 1
+            },
+            {
+                "class": "water",
+                "date": "202007",
+                "value": 1
+            },
+            {
+                "class": "water",
+                "date": "202008",
+                "value": 4
+            }
+        ]
+    }
+}
 ```
 **일일, 주간, 월간 통계 가져오기 실패 - 유효하지 않은 token일 경우**
 ```
