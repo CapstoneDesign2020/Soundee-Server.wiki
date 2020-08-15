@@ -18,7 +18,7 @@ Welcome to the Soundee-Server wiki!
 **회원 관리**
 * [[POST] 회원 가입](https://github.com/CapstoneDesign2020/Soundee-Server/wiki/%5BPOST%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
 * [[GET] 로그인](https://github.com/CapstoneDesign2020/Soundee-Server/wiki/%5BGET%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
-* [DELETE] 회원 탈퇴
+* [[DELETE] 회원 탈퇴](https://github.com/CapstoneDesign2020/Soundee-Server/wiki/%5BDELETE%5D-%ED%9A%8C%EC%9B%90-%ED%83%88%ED%87%B4)
 
 
 **HOME**
