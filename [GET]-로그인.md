@@ -1,7 +1,7 @@
 ## 로그인
 METHOD | PATH | EXPLANATION
 ---- | ---- | ---- 
-POST | /user/signin | 로그인
+GET | /user/signin | 로그인
 
 ### req Header
 ```
