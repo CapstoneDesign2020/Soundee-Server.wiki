@@ -2,7 +2,7 @@ Welcome to the Soundee-Server wiki!
 
 # 📃API 명세서📃
 
-📎 BASE URL : AWS 땜에... 일단 localhost...^^
+📎 BASE URL : 일단 localhost...^^
 
 ## 프로그램 요청
 
