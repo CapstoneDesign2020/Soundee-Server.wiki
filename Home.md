@@ -27,7 +27,7 @@ Welcome to the Soundee-Server wiki!
 
 **CHART**
 * [[GET] 일일 통계 요청](https://github.com/CapstoneDesign2020/Soundee-Server/wiki/%5BGET%5D-%EC%9D%BC%EC%9D%BC-%ED%86%B5%EA%B3%84-%EC%9A%94%EC%B2%AD)
-* [[GET] 주간 통계 요청](https://github.com/CapstoneDesign2020/Soundee-Server/wiki/%5BGET%5D-%EC%9D%BC%EC%9D%BC-%ED%86%B5%EA%B3%84-%EC%9A%94%EC%B2%AD)
+* [[GET] 주간 통계 요청](https://github.com/CapstoneDesign2020/Soundee-Server/wiki/%5BGET%5D-%EC%A3%BC%EA%B0%84-%ED%86%B5%EA%B3%84-%EC%9A%94%EC%B2%AD)
 * [[GET] 월간 통계 요청](https://github.com/CapstoneDesign2020/Soundee-Server/wiki/%5BGET%5D-%EC%9D%BC%EC%9D%BC-%ED%86%B5%EA%B3%84-%EC%9A%94%EC%B2%AD)
 ***
 
