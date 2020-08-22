@@ -14,7 +14,7 @@ token : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjgsIm5hbWUiOiLsp4DtmJwiLC
 
 key | EXPLANATION | type | 비고
 ---- | ---- | ---- | ----
-current_sound_idx | current_sound의 인덱스 | INT | NOT NULL
+soundIdx | sound의 인덱스 | INT | NOT NULL
 
 - - - 
 ### res Body
@@ -34,12 +34,12 @@ current_sound_idx | current_sound의 인덱스 | INT | NOT NULL
     "message": "유효하지 않은 token 입니다."
 }
 ```
-**소리 정보 삭제 실패 - 잘못된 current_sound_idx일 경우**
+**소리 정보 삭제 실패 - 잘못된 soundIdx일 경우**
 ```
 {
     "status": 400,
     "success": false,
-    "message": "잘못된 current_sound_idx 입니다."
+    "message": "잘못된 soundIdx 입니다."
 }
 ```
 **INTERNAL SERVER ERROR**
