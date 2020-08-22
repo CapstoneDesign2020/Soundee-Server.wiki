@@ -23,7 +23,7 @@ soundIdx | sound의 인덱스 | INT | NOT NULL
 {
     "status": 200,
     "success": true,
-    "message": "소리 정보 삭제 성공"
+    "message": "소리 데이터 지우기 성공",
 }
 ```
 **소리 정보 삭제 실패 - 유효하지 않은 token일 경우**
@@ -34,12 +34,12 @@ soundIdx | sound의 인덱스 | INT | NOT NULL
     "message": "유효하지 않은 token 입니다."
 }
 ```
-**소리 정보 삭제 실패 - 잘못된 soundIdx일 경우**
+**소리 정보 삭제 실패 - 지우고자 하는 soundIdx가 없을 경우**
 ```
 {
     "status": 400,
     "success": false,
-    "message": "잘못된 soundIdx 입니다."
+    "message": "지우고자 하는 소리 데이터가 없습니다."
 }
 ```
 **INTERNAL SERVER ERROR**
