@@ -20,30 +20,88 @@ NONE
     "status": 200,
     "success": true,
     "message": "차트 데이터 가져오기 성공",
-    "data": {
-        "sun": [
-            {
-                "class": "motor",
-                "date": "20200816",
-                "value": 8
-            },
-            {
-                "class": "water",
-                "date": "20200816",
-                "value": 7
-            },
-            {
-                "class": "sum",
-                "date": "20200816",
-                "value": 15
-            },
-            {
-                "class": "sum",
-                "date": null,
-                "value": 15
-            }
-        ]
-    }
+    "data": [
+        {
+            "day": "sun",
+            "soundSum": 2,
+            "details": [
+                {
+                    "class": "water",
+                    "date": "2020-08-23",
+                    "value": 1
+                },
+                {
+                    "class": "motor",
+                    "date": "2020-08-23",
+                    "value": 1
+                }
+            ]
+        },
+        {
+            "day": "mon",
+            "soundSum": 2,
+            "details": [
+                {
+                    "class": "water",
+                    "date": "2020-08-24",
+                    "value": 1
+                },
+                {
+                    "class": "motor",
+                    "date": "2020-08-24",
+                    "value": 1
+                }
+            ]
+        },
+        {
+            "day": "tue",
+            "soundSum": 2,
+            "details": [
+                {
+                    "class": "water",
+                    "date": "2020-08-25",
+                    "value": 1
+                },
+                {
+                    "class": "motor",
+                    "date": "2020-08-25",
+                    "value": 1
+                }
+            ]
+        },
+        {
+            "day": "wed",
+            "soundSum": 5,
+            "details": [
+                {
+                    "class": "water",
+                    "date": "2020-08-26",
+                    "value": 3
+                },
+                {
+                    "class": "motor",
+                    "date": "2020-08-26",
+                    "value": 2
+                }
+            ]
+        },
+        {
+            "day": "thu",
+            "soundSum": 2,
+            "details": [
+                {
+                    "class": "water",
+                    "date": "2020-08-27",
+                    "value": 1
+                },
+                {
+                    "class": "motor",
+                    "date": "2020-08-27",
+                    "value": 1
+                }
+            ]
+        }
+    ]
 }
 ```
 **일일, 주간, 월간 통계 가져오기 실패 - 유효하지 않은 token일 경우**
