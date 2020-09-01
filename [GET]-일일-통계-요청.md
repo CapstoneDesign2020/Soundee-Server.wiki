@@ -23,13 +23,28 @@ NONE
     "data": [
         {
             "class": "water",
-            "date": "20200816",
-            "value": 7
+            "date": "2020-09-01",
+            "value": 1
         },
         {
-            "class": "motor",
-            "date": "20200816",
-            "value": 8
+            "class": "drop",
+            "date": "2020-09-01",
+            "value": 1
+        },
+        {
+            "class": "baby",
+            "date": null,
+            "value": 0
+        },
+        {
+            "class": "siren",
+            "date": null,
+            "value": 0
+        },
+        {
+            "class": "glass",
+            "date": null,
+            "value": 0
         }
     ]
 }
