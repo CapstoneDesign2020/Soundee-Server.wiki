@@ -23,33 +23,73 @@ NONE
     "data": [
         {
             "day": "sun",
-            "soundSum": 2,
+            "soundSum": 1,
             "details": [
                 {
                     "class": "water",
-                    "date": "2020-08-23",
-                    "value": 1
+                    "date": null,
+                    "value": 0
                 },
                 {
                     "class": "motor",
-                    "date": "2020-08-23",
+                    "date": null,
+                    "value": 0
+                },
+                {
+                    "class": "drop",
+                    "date": "2020-08-30",
                     "value": 1
+                },
+                {
+                    "class": "baby",
+                    "date": null,
+                    "value": 0
+                },
+                {
+                    "class": "siren",
+                    "date": null,
+                    "value": 0
+                },
+                {
+                    "class": "glass",
+                    "date": null,
+                    "value": 0
                 }
             ]
         },
         {
             "day": "mon",
-            "soundSum": 2,
+            "soundSum": 7,
             "details": [
                 {
                     "class": "water",
-                    "date": "2020-08-24",
-                    "value": 1
+                    "date": "2020-08-31",
+                    "value": 5
                 },
                 {
                     "class": "motor",
-                    "date": "2020-08-24",
-                    "value": 1
+                    "date": null,
+                    "value": 0
+                },
+                {
+                    "class": "drop",
+                    "date": "2020-08-31",
+                    "value": 2
+                },
+                {
+                    "class": "baby",
+                    "date": null,
+                    "value": 0
+                },
+                {
+                    "class": "siren",
+                    "date": null,
+                    "value": 0
+                },
+                {
+                    "class": "glass",
+                    "date": null,
+                    "value": 0
                 }
             ]
         },
@@ -59,45 +99,33 @@ NONE
             "details": [
                 {
                     "class": "water",
-                    "date": "2020-08-25",
+                    "date": "2020-09-01",
                     "value": 1
                 },
                 {
                     "class": "motor",
-                    "date": "2020-08-25",
-                    "value": 1
-                }
-            ]
-        },
-        {
-            "day": "wed",
-            "soundSum": 5,
-            "details": [
-                {
-                    "class": "water",
-                    "date": "2020-08-26",
-                    "value": 3
+                    "date": null,
+                    "value": 0
                 },
                 {
-                    "class": "motor",
-                    "date": "2020-08-26",
-                    "value": 2
-                }
-            ]
-        },
-        {
-            "day": "thu",
-            "soundSum": 2,
-            "details": [
-                {
-                    "class": "water",
-                    "date": "2020-08-27",
+                    "class": "drop",
+                    "date": "2020-09-01",
                     "value": 1
                 },
                 {
-                    "class": "motor",
-                    "date": "2020-08-27",
-                    "value": 1
+                    "class": "baby",
+                    "date": null,
+                    "value": 0
+                },
+                {
+                    "class": "siren",
+                    "date": null,
+                    "value": 0
+                },
+                {
+                    "class": "glass",
+                    "date": null,
+                    "value": 0
                 }
             ]
         }
