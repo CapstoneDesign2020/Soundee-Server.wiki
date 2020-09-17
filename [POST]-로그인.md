@@ -31,7 +31,10 @@ password | user의 비밀번호 값 | String |
     "success": true,
     "message": "로그인 성공",
     "data": {
-        "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjQsIm5hbWUiOiLsp4DtmJwiLCJpYXQiOjE1OTcwNzA4OTMsImV4cCI6MTU5NzA3NDQ5MywiaXNzIjoiZHVrc3VuZyJ9.3tBzHm60QdXnmI98ad03mzqzjRYtPkX4ihEtgCSAmJU"
+        "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjUsIm5hbWUiOiJkbXNkIiwiaWF0IjoxNjAwMzUwNzM5LCJleHAiOjE2MDA5NTU1MzksImlzcyI6InNvdW5kZWUifQ.L8bWmBiJw8gaoIDlfts40qRd-JuR9J4evRKVlK7TndQ",
+        "userIdx": 5,
+        "email": "dmsdl@naver.com",
+        "name": "dmsd"
     }
 }
 ```
